@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#121318" />
-  <meta name="description" content="Official support, account & data deletion instructions, Privacy Policy, and Terms of Service for Notefun." />
-  <title data-title-en="Notefun — Support & Legal" data-title-tr="Notefun — Destek ve Yasal Bilgiler">Notefun — Support &amp; Legal</title>
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#E1D6C7" />
+  <meta name="description" content="Direct support contact, self-service account and data deletion instructions, Privacy Policy, and Terms of Service for Notefun." />
+  <title data-title-en="Notefun — Help & Legal" data-title-tr="Notefun — Destek ve Yasal Bilgiler">Notefun — Help &amp; Legal</title>
   <script>
     (function () {
       try {
@@ -17,501 +17,23 @@
       } catch (e) {}
     })();
   </script>
-  <style>
-    :root {
-      --bg: #121318;
-      --surface: #1b1d25;
-      --surface-elevated: #222531;
-      --surface-subtle: #161820;
-      --accent: #7c6cff;
-      --accent-hover: #9284ff;
-      --accent-soft: rgba(124, 108, 255, 0.14);
-      --accent-border: rgba(124, 108, 255, 0.35);
-      --border: rgba(255, 255, 255, 0.08);
-      --border-strong: rgba(255, 255, 255, 0.14);
-      --text: #f4f5f8;
-      --text-secondary: #b1b7c7;
-      --text-muted: #7c8399;
-      --danger-soft: rgba(239, 107, 107, 0.12);
-      --danger-border: rgba(239, 107, 107, 0.28);
-      --danger-text: #f7a4a4;
-      --radius-lg: 16px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    html[data-lang="tr"] .lang-en {
-      display: none !important;
-    }
-
-    html:not([data-lang="tr"]) .lang-tr {
-      display: none !important;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background-color: var(--bg);
-      background-image: radial-gradient(900px 420px at 50% -120px, rgba(124, 108, 255, 0.14), transparent 70%);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: var(--accent-hover);
-      text-decoration: none;
-      transition: color 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
-    }
-
-    a:hover {
-      color: #b4a9ff;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      background: rgba(18, 19, 24, 0.84);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .topbar-inner {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: -0.01em;
-    }
-
-    .brand:hover {
-      color: var(--text);
-    }
-
-    .brand-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      display: grid;
-      place-items: center;
-      background: linear-gradient(135deg, var(--accent), #5546d6);
-      box-shadow: 0 6px 18px rgba(124, 108, 255, 0.28);
-      flex-shrink: 0;
-    }
-
-    .nav-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
-
-    .nav-link {
-      padding: 7px 12px;
-      border-radius: var(--radius-sm);
-      font-size: 0.9rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      border: 1px solid transparent;
-    }
-
-    .nav-link:hover {
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .nav-link.active {
-      color: var(--text);
-      background: var(--accent-soft);
-      border-color: var(--accent-border);
-    }
-
-    .lang-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 7px 12px;
-      border-radius: var(--radius-sm);
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .lang-toggle:hover {
-      background: var(--surface-elevated);
-      border-color: var(--accent-border);
-    }
-
-    .lang-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .lang-code {
-      padding: 1px 6px;
-      border-radius: 5px;
-      font-size: 0.75rem;
-      letter-spacing: 0.03em;
-    }
-
-    html:not([data-lang="tr"]) .lang-code-en,
-    html[data-lang="tr"] .lang-code-tr {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    html:not([data-lang="tr"]) .lang-code-tr,
-    html[data-lang="tr"] .lang-code-en {
-      color: var(--text-muted);
-    }
-
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
-
-    .hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      margin-bottom: 24px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(460px 180px at 100% 0%, rgba(124, 108, 255, 0.12), transparent 70%);
-      pointer-events: none;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      color: #c8c0ff;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      margin-bottom: 14px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(1.7rem, 3.4vw, 2.25rem);
-      line-height: 1.2;
-      letter-spacing: -0.025em;
-      color: var(--text);
-    }
-
-    .hero-lead {
-      margin: 0 0 18px;
-      color: var(--text-secondary);
-      max-width: 66ch;
-      font-size: 1.02rem;
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 20px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .meta-item strong {
-      color: var(--text-secondary);
-      font-weight: 600;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 26px 28px;
-      margin-bottom: 20px;
-    }
-
-    .card-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .icon-box {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      color: #c6bfff;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .icon-box.danger {
-      background: var(--danger-soft);
-      border-color: var(--danger-border);
-      color: var(--danger-text);
-    }
-
-    h2 {
-      margin: 0;
-      font-size: 1.22rem;
-      line-height: 1.3;
-      letter-spacing: -0.01em;
-      color: var(--text);
-    }
-
-    p {
-      margin: 0 0 14px;
-      color: var(--text-secondary);
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul, ol {
-      margin: 12px 0 16px;
-      padding-left: 20px;
-      color: var(--text-secondary);
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-      margin-top: 18px;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 10px;
-      background: var(--accent);
-      color: #ffffff;
-      font-weight: 600;
-      font-size: 0.94rem;
-      box-shadow: 0 6px 20px rgba(124, 108, 255, 0.25);
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      color: #ffffff;
-    }
-
-    .email-chip {
-      display: inline-flex;
-      align-items: center;
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.88rem;
-    }
-
-    .path-pill {
-      display: inline-block;
-      padding: 2px 9px;
-      border-radius: 6px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-      font-weight: 600;
-      font-size: 0.92em;
-      white-space: nowrap;
-    }
-
-    .notice-box {
-      margin-top: 16px;
-      padding: 14px 16px;
-      border-radius: var(--radius-md);
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-    }
-
-    .legal-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-      margin-top: 16px;
-    }
-
-    .doc-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      padding: 20px;
-      border-radius: var(--radius-md);
-      background: var(--surface-subtle);
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .doc-card:hover {
-      border-color: var(--accent-border);
-      background: var(--surface-elevated);
-      color: var(--text);
-    }
-
-    .doc-title {
-      font-weight: 700;
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-      color: var(--text);
-    }
-
-    .doc-desc {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin: 0;
-    }
-
-    .doc-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent-hover);
-    }
-
-    footer {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 0 20px 40px;
-      border-top: 1px solid var(--border);
-      padding-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px 20px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .footer-links a {
-      color: var(--text-secondary);
-    }
-
-    .footer-links a:hover {
-      color: var(--accent-hover);
-    }
-
-    @media (max-width: 680px) {
-      .hero,
-      .card {
-        padding: 22px 18px;
-      }
-
-      .legal-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .topbar-inner {
-        padding: 12px 16px;
-      }
-
-      .container {
-        padding: 24px 16px 48px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="index.html" data-page="index.html">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 20h9" />
-            <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3.5 13V3L12.5 13V3" />
           </svg>
         </span>
         <span>Notefun</span>
       </a>
 
-      <div class="nav-group">
+      <div class="nav-right">
         <nav class="nav-links" aria-label="Primary navigation">
-          <a class="nav-link active" href="index.html" data-page="index.html">
+          <a class="nav-link active" href="index.html" data-page="index.html" aria-current="page">
             <span class="lang-en">Support</span>
             <span class="lang-tr">Destek</span>
           </a>
@@ -525,235 +47,237 @@
           </a>
         </nav>
 
-        <button type="button" id="lang-toggle" class="lang-toggle" aria-pressed="false" aria-label="Switch language">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M2 12h20" />
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-          </svg>
-          <span class="lang-pill">
-            <span class="lang-code lang-code-en">EN</span>
-            <span class="lang-code lang-code-tr">TR</span>
-          </span>
-        </button>
+        <span class="nav-divider" aria-hidden="true"></span>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="tr" aria-pressed="false">TR</button>
+        </div>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="eyebrow">
-        <span class="lang-en">Official Help &amp; Legal Center</span>
-        <span class="lang-tr">Resmi Destek ve Yasal Bilgi Merkezi</span>
-      </div>
-      <h1>
-        <span class="lang-en">Notefun — Support &amp; Legal</span>
-        <span class="lang-tr">Notefun — Destek ve Yasal Bilgiler</span>
+  <main class="hub-main">
+    <header class="page-header">
+      <span class="micro-label">
+        <span class="lang-en">Support &amp; Legal</span>
+        <span class="lang-tr">Destek ve Yasal Bilgiler</span>
+      </span>
+      <h1 class="page-title">
+        <span class="lang-en">Notefun Help &amp; Legal</span>
+        <span class="lang-tr">Notefun Destek ve Yasal Bilgiler</span>
       </h1>
-      <p class="hero-lead lang-en">
-        Find direct support contact details, self-service account and data deletion instructions, and the current Privacy Policy and Terms of Service for Notefun.
+      <p class="page-subtitle lang-en">
+        Direct support contact, self-service account and data deletion instructions, and the current Privacy Policy and Terms of Service.
       </p>
-      <p class="hero-lead lang-tr">
-        Notefun için doğrudan destek iletişim bilgilerini, uygulama içi hesap ve veri silme adımlarını, güncel Gizlilik Politikasını ve Kullanım Koşullarını bu sayfada bulabilirsiniz.
+      <p class="page-subtitle lang-tr">
+        Doğrudan destek iletişim bilgileri, uygulama içi hesap ve veri silme adımları ile güncel Gizlilik Politikası ve Kullanım Koşulları.
       </p>
-      <div class="meta-row">
-        <div class="meta-item">
-          <span class="lang-en"><strong>Effective Date:</strong> December 8, 2026</span>
-          <span class="lang-tr"><strong>Yürürlük Tarihi:</strong> 8 Aralık 2026</span>
+      <div class="page-meta">
+        <span>
+          <span class="lang-en">Updated December 8, 2026</span>
+          <span class="lang-tr">Güncelleme: 8 Aralık 2026</span>
+        </span>
+      </div>
+    </header>
+
+    <div class="stationery-grid">
+      <section class="paper-card" id="contact" aria-labelledby="contact-heading">
+        <div class="card-label-row">
+          <h2 class="micro-label" id="contact-heading">
+            <span class="lang-en">Contact &amp; Support</span>
+            <span class="lang-tr">İletişim ve Destek</span>
+          </h2>
+          <span class="card-marker" aria-hidden="true"></span>
         </div>
-        <div class="meta-item">
-          <span class="lang-en"><strong>Support Email:</strong> <a href="mailto:notefun.support@gmail.com">notefun.support@gmail.com</a></span>
-          <span class="lang-tr"><strong>Destek E-postası:</strong> <a href="mailto:notefun.support@gmail.com">notefun.support@gmail.com</a></span>
+
+        <div class="lang-en">
+          <p>
+            Need help with your Notefun account, cloud sync, voice transcription, attachments, or bug reports? Reach our support team directly by email.
+          </p>
+          <ul class="card-list">
+            <li>Include the email address associated with your Notefun account, if applicable.</li>
+            <li>Note your device model, operating system version, and steps to reproduce any issue.</li>
+            <li>For privacy inquiries or data requests, mention <strong>Privacy Request</strong> in the subject line.</li>
+          </ul>
         </div>
-      </div>
-    </section>
 
-    <section class="card" id="contact">
-      <div class="card-header">
-        <div class="icon-box" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect width="20" height="16" x="2" y="4" rx="2" />
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-          </svg>
+        <div class="lang-tr">
+          <p>
+            Notefun hesabınız, bulut senkronizasyonu, ses dökümü, dosya ekleri veya hata bildirimleri konusunda yardıma mı ihtiyacınız var? Destek ekibimize doğrudan e-posta ile ulaşabilirsiniz.
+          </p>
+          <ul class="card-list">
+            <li>Varsa Notefun hesabınıza bağlı e-posta adresini mesajınıza ekleyin.</li>
+            <li>Cihaz modelinizi, işletim sistemi sürümünüzü ve sorunun nasıl oluştuğunu kısaca belirtin.</li>
+            <li>Gizlilik veya veri talepleriniz için konu satırına <strong>Veri / Gizlilik Talebi</strong> yazabilirsiniz.</li>
+          </ul>
         </div>
-        <h2>
-          <span class="lang-en">Contact &amp; Support</span>
-          <span class="lang-tr">İletişim ve Destek</span>
-        </h2>
-      </div>
 
-      <div class="lang-en">
-        <p>
-          Need help with your Notefun account, cloud sync, voice transcription, attachments, or bug reports? Reach our support team directly by email.
-        </p>
-        <ul>
-          <li>Include the email address associated with your Notefun account (if applicable).</li>
-          <li>Describe your device model, operating system version, and steps to reproduce any issue.</li>
-          <li>For privacy inquiries or data requests, mention <strong>Privacy Request</strong> in the subject line.</li>
-        </ul>
-      </div>
-
-      <div class="lang-tr">
-        <p>
-          Notefun hesabınız, bulut senkronizasyonu, ses dökümü, dosya ekleri veya hata bildirimleri konusunda yardıma mı ihtiyacınız var? Destek ekibimize doğrudan e-posta ile ulaşabilirsiniz.
-        </p>
-        <ul>
-          <li>Varsa Notefun hesabınıza bağlı e-posta adresini mesajınıza ekleyin.</li>
-          <li>Cihaz modelinizi, işletim sistemi sürümünüzü ve sorunun nasıl oluştuğunu kısaca belirtin.</li>
-          <li>Gizlilik veya veri talepleriniz için konu satırına <strong>Veri / Gizlilik Talebi</strong> yazabilirsiniz.</li>
-        </ul>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn-primary" href="mailto:notefun.support@gmail.com?subject=Notefun%20Support">
-          <span class="lang-en">Email Support</span>
-          <span class="lang-tr">Destek Ekibine Yaz</span>
-        </a>
-        <a class="email-chip" href="mailto:notefun.support@gmail.com">notefun.support@gmail.com</a>
-      </div>
-    </section>
-
-    <section class="card" id="account-deletion">
-      <div class="card-header">
-        <div class="icon-box danger" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 6h18" />
-            <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
-            <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
-            <line x1="10" x2="10" y1="11" y2="17" />
-            <line x1="14" x2="14" y1="11" y2="17" />
-          </svg>
+        <div class="contact-actions">
+          <div class="email-bar">
+            <span class="email-address" id="support-email">notefun.support@gmail.com</span>
+            <button type="button" class="btn-copy" id="copy-email-btn" aria-live="polite">
+              <span class="copy-idle">
+                <span class="lang-en">Copy</span>
+                <span class="lang-tr">Kopyala</span>
+              </span>
+              <span class="copy-done" hidden>
+                <span class="lang-en">Copied</span>
+                <span class="lang-tr">Kopyalandı</span>
+              </span>
+            </button>
+          </div>
+          <div class="mail-action-row">
+            <a class="btn-ink" id="open-mail-link" href="mailto:notefun.support@gmail.com?subject=Notefun%20Support">
+              <span class="lang-en">Open Mail</span>
+              <span class="lang-tr">E-posta Aç</span>
+              <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
-        <h2>
-          <span class="lang-en">Account &amp; Data Deletion</span>
-          <span class="lang-tr">Hesap ve Veri Silme</span>
-        </h2>
-      </div>
+      </section>
 
-      <div class="lang-en">
-        <p>
-          You have full control over your account and personal content. You can permanently delete your Notefun account and associated cloud data at any time using either option below:
-        </p>
-        <ol>
-          <li>
-            <strong>In-App Self-Service:</strong> Open Notefun and go to <span class="path-pill">Profile &gt; Delete Account</span>. Confirm the prompt to permanently delete your account, notes, drawings, folders, todos, reminders, uploaded media/PDFs, voice recordings, transcripts, and preferences.
-          </li>
-          <li>
-            <strong>Email Deletion Request:</strong> If you no longer have access to the app, send a deletion request to <a href="mailto:notefun.support@gmail.com?subject=Notefun%20Account%20Deletion%20Request">notefun.support@gmail.com</a> from your registered account email address so we can verify ownership and complete removal.
-          </li>
-        </ol>
-        <div class="notice-box">
-          <strong>Local Cache:</strong> Signing out or deleting your account clears your local offline cache on that device. Permanent deletion cannot be undone once confirmed.
+      <section class="paper-card" id="account-deletion" aria-labelledby="deletion-heading">
+        <div class="card-label-row">
+          <h2 class="micro-label" id="deletion-heading">
+            <span class="lang-en">Account &amp; Data Deletion</span>
+            <span class="lang-tr">Hesap ve Veri Silme</span>
+          </h2>
+          <span class="card-marker card-marker--muted" aria-hidden="true"></span>
         </div>
-      </div>
 
-      <div class="lang-tr">
-        <p>
-          Hesabınız ve kişisel içerikleriniz üzerinde tam kontrole sahipsiniz. Notefun hesabınızı ve ilişkili bulut verilerinizi dilediğiniz zaman aşağıdaki yöntemlerden biriyle kalıcı olarak silebilirsiniz:
-        </p>
-        <ol>
-          <li>
-            <strong>Uygulama İçi Silme:</strong> Notefun uygulamasını açın ve <span class="path-pill">Profil &gt; Hesabı Sil</span> adımına gidin. Onay verdiğinizde hesabınızla birlikte tüm notlarınız, çizimleriniz, klasörleriniz, yapılacaklar listeniz, hatırlatıcılarınız, yüklenen görsel/PDF dosyalarınız, ses kayıtlarınız, ses dökümleriniz ve tercihleriniz kalıcı olarak silinir.
-          </li>
-          <li>
-            <strong>E-posta ile Silme Talebi:</strong> Uygulamaya erişiminiz yoksa, hesap sahipliğini doğrulayabilmemiz için kayıtlı e-posta adresinizden <a href="mailto:notefun.support@gmail.com?subject=Notefun%20Hesap%20Silme%20Talebi">notefun.support@gmail.com</a> adresine silme talebi gönderebilirsiniz.
-          </li>
-        </ol>
-        <div class="notice-box">
-          <strong>Yerel Önbellek:</strong> Oturumu kapattığınızda veya hesabınızı sildiğinizde cihazınızdaki yerel çevrimdışı önbellek temizlenir. Hesap silme işlemi onaylandıktan sonra geri alınamaz.
+        <div class="lang-en">
+          <p>
+            You retain full control over your account and personal content. Permanently delete your Notefun account and associated cloud data at any time:
+          </p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">01</span>
+              <span>
+                <strong>In-App Self-Service:</strong> Open Notefun and go to <span class="inline-path">Profile &rarr; Delete Account</span>. Confirm to permanently delete your account, notes, drawings, folders, to-dos, reminders, uploaded media/PDFs, voice recordings, transcripts, and preferences.
+              </span>
+            </li>
+            <li class="step-item">
+              <span class="step-num">02</span>
+              <span>
+                <strong>Email Request:</strong> If you cannot access the app, email <a class="inline-link" href="mailto:notefun.support@gmail.com?subject=Notefun%20Account%20Deletion%20Request">notefun.support@gmail.com</a> from your registered account address so we can verify ownership and complete removal.
+              </span>
+            </li>
+          </ol>
         </div>
-      </div>
-    </section>
 
-    <section class="card" id="legal-documents">
-      <div class="card-header">
-        <div class="icon-box" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
-            <polyline points="14 2 14 8 20 8" />
-            <line x1="8" x2="16" y1="13" y2="13" />
-            <line x1="8" x2="16" y1="17" y2="17" />
-          </svg>
+        <div class="lang-tr">
+          <p>
+            Hesabınız ve kişisel içerikleriniz üzerinde tam kontrole sahipsiniz. Notefun hesabınızı ve ilişkili bulut verilerinizi dilediğiniz zaman kalıcı olarak silebilirsiniz:
+          </p>
+          <ol class="step-list">
+            <li class="step-item">
+              <span class="step-num">01</span>
+              <span>
+                <strong>Uygulama İçi Silme:</strong> Notefun uygulamasını açın ve <span class="inline-path">Profil &rarr; Hesabı Sil</span> adımına gidin. Onay verdiğinizde hesabınız, notlarınız, çizimleriniz, klasörleriniz, yapılacaklar listeniz, hatırlatıcılarınız, yüklenen görsel/PDF dosyalarınız, ses kayıtlarınız, ses dökümleriniz ve tercihleriniz kalıcı olarak silinir.
+              </span>
+            </li>
+            <li class="step-item">
+              <span class="step-num">02</span>
+              <span>
+                <strong>E-posta Talebi:</strong> Uygulamaya erişiminiz yoksa, hesap sahipliğini doğrulayabilmemiz için kayıtlı e-posta adresinizden <a class="inline-link" href="mailto:notefun.support@gmail.com?subject=Notefun%20Hesap%20Silme%20Talebi">notefun.support@gmail.com</a> adresine silme talebi gönderin.
+              </span>
+            </li>
+          </ol>
         </div>
-        <h2>
+
+        <div class="card-footnote">
+          <span class="lang-en"><strong>Local Cache:</strong> Signing out or deleting your account clears your local offline cache on that device. Permanent deletion cannot be undone once confirmed.</span>
+          <span class="lang-tr"><strong>Yerel Önbellek:</strong> Oturumu kapattığınızda veya hesabınızı sildiğinizde cihazınızdaki yerel çevrimdışı önbellek temizlenir. Hesap silme işlemi onaylandıktan sonra geri alınamaz.</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="legal-section" id="legal-documents" aria-labelledby="legal-heading">
+      <div class="legal-section-head">
+        <h2 class="micro-label" id="legal-heading">
           <span class="lang-en">Legal Documents</span>
           <span class="lang-tr">Yasal Belgeler</span>
         </h2>
       </div>
 
-      <p class="lang-en">
-        Review how Notefun handles your personal information, device permissions, third-party processors, content ownership, and service terms.
-      </p>
-      <p class="lang-tr">
-        Notefun'ın kişisel verilerinizi, cihaz izinlerini, üçüncü taraf işleyicileri, içerik mülkiyetini ve hizmet koşullarını nasıl düzenlediğini inceleyin.
-      </p>
-
-      <div class="legal-grid">
-        <a class="doc-card" href="privacy.html" data-page="privacy.html">
-          <div>
-            <div class="doc-title">
+      <div class="legal-list">
+        <a class="legal-row" href="privacy.html" data-page="privacy.html">
+          <div class="legal-row-body">
+            <div class="legal-row-title">
               <span class="lang-en">Privacy Policy</span>
               <span class="lang-tr">Gizlilik Politikası</span>
             </div>
-            <p class="doc-desc lang-en">
-              Data collection, strict user-triggered permissions, Supabase &amp; Gemini API usage, storage security, and account deletion.
+            <p class="legal-row-desc lang-en">
+              Data collection, strict user-triggered device permissions, Supabase &amp; Gemini API usage, storage security, and account deletion.
             </p>
-            <p class="doc-desc lang-tr">
-              Veri toplama, yalnızca kullanıcı işlemiyle tetiklenen izinler, Supabase ve Gemini API kullanımı, güvenlik ve hesap silme.
+            <p class="legal-row-desc lang-tr">
+              Veri toplama, yalnızca kullanıcı işlemiyle tetiklenen izinler, Supabase ve Gemini API kullanımı, depolama güvenliği ve hesap silme.
             </p>
           </div>
-          <span class="doc-cta">
-            <span class="lang-en">Read Privacy Policy &rarr;</span>
-            <span class="lang-tr">Gizlilik Politikasını Oku &rarr;</span>
-          </span>
+          <div class="legal-row-right">
+            <span class="legal-row-date">
+              <span class="lang-en">Effective Dec 8, 2026</span>
+              <span class="lang-tr">Yürürlük: 8 Ara 2026</span>
+            </span>
+            <span class="legal-row-arrow" aria-hidden="true">&rarr;</span>
+          </div>
         </a>
 
-        <a class="doc-card" href="terms.html" data-page="terms.html">
-          <div>
-            <div class="doc-title">
+        <a class="legal-row" href="terms.html" data-page="terms.html">
+          <div class="legal-row-body">
+            <div class="legal-row-title">
               <span class="lang-en">Terms of Service</span>
               <span class="lang-tr">Kullanım Koşulları</span>
             </div>
-            <p class="doc-desc lang-en">
+            <p class="legal-row-desc lang-en">
               Account responsibilities, full user ownership of content, acceptable use rules, AI transcription disclaimer, and liability terms.
             </p>
-            <p class="doc-desc lang-tr">
+            <p class="legal-row-desc lang-tr">
               Hesap sorumluluğu, içerikte tam kullanıcı mülkiyeti, kabul edilebilir kullanım, yapay zeka döküm uyarısı ve sorumluluk sınırları.
             </p>
           </div>
-          <span class="doc-cta">
-            <span class="lang-en">Read Terms of Service &rarr;</span>
-            <span class="lang-tr">Kullanım Koşullarını Oku &rarr;</span>
-          </span>
+          <div class="legal-row-right">
+            <span class="legal-row-date">
+              <span class="lang-en">Effective Dec 8, 2026</span>
+              <span class="lang-tr">Yürürlük: 8 Ara 2026</span>
+            </span>
+            <span class="legal-row-arrow" aria-hidden="true">&rarr;</span>
+          </div>
         </a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div>
-      <span class="lang-en">&copy; 2026 Notefun &middot; Effective December 8, 2026</span>
-      <span class="lang-tr">&copy; 2026 Notefun &middot; Yürürlük: 8 Aralık 2026</span>
-    </div>
-    <div class="footer-links">
-      <a href="privacy.html" data-page="privacy.html">
-        <span class="lang-en">Privacy Policy</span>
-        <span class="lang-tr">Gizlilik Politikası</span>
-      </a>
-      <a href="terms.html" data-page="terms.html">
-        <span class="lang-en">Terms of Service</span>
-        <span class="lang-tr">Kullanım Koşulları</span>
-      </a>
+  <footer class="site-footer site-footer--hub">
+    <div class="footer-inner">
+      <span>&copy; 2026 Notefun</span>
+      <span class="meta-dot" aria-hidden="true">&middot;</span>
       <a href="mailto:notefun.support@gmail.com">notefun.support@gmail.com</a>
+      <span class="meta-dot" aria-hidden="true">&middot;</span>
+      <a href="privacy.html" data-page="privacy.html">
+        <span class="lang-en">Privacy</span>
+        <span class="lang-tr">Gizlilik</span>
+      </a>
+      <span class="meta-dot" aria-hidden="true">&middot;</span>
+      <a href="terms.html" data-page="terms.html">
+        <span class="lang-en">Terms</span>
+        <span class="lang-tr">Koşullar</span>
+      </a>
     </div>
   </footer>
 
   <script>
     (function () {
       var html = document.documentElement;
-      var toggle = document.getElementById('lang-toggle');
+      var langBtns = document.querySelectorAll('[data-set-lang]');
       var navLinks = document.querySelectorAll('a[data-page]');
       var titleEl = document.querySelector('title');
+      var mailLink = document.getElementById('open-mail-link');
+      var copyBtn = document.getElementById('copy-email-btn');
+      var emailEl = document.getElementById('support-email');
+      var copyTimer = null;
 
       function applyLang(lang, updateUrl) {
         var isTr = lang === 'tr';
@@ -765,9 +289,10 @@
           if (nextTitle) document.title = nextTitle;
         }
 
-        if (toggle) {
-          toggle.setAttribute('aria-pressed', isTr ? 'true' : 'false');
-          toggle.setAttribute('aria-label', isTr ? 'Switch language to English' : 'Dili Türkçe olarak değiştir');
+        for (var b = 0; b < langBtns.length; b++) {
+          var btn = langBtns[b];
+          var active = btn.getAttribute('data-set-lang') === (isTr ? 'tr' : 'en');
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
         }
 
         for (var i = 0; i < navLinks.length; i++) {
@@ -775,6 +300,15 @@
           var base = link.getAttribute('data-page');
           var hash = link.getAttribute('data-hash') || '';
           link.setAttribute('href', (isTr ? base + '?lang=tr' : base) + hash);
+        }
+
+        if (mailLink) {
+          mailLink.setAttribute(
+            'href',
+            isTr
+              ? 'mailto:notefun.support@gmail.com?subject=Notefun%20Destek'
+              : 'mailto:notefun.support@gmail.com?subject=Notefun%20Support'
+          );
         }
 
         if (updateUrl) {
@@ -792,11 +326,54 @@
 
       applyLang(html.dataset.lang === 'tr' ? 'tr' : 'en', false);
 
-      if (toggle) {
-        toggle.addEventListener('click', function () {
-          var current = html.dataset.lang === 'tr' ? 'tr' : 'en';
-          applyLang(current === 'tr' ? 'en' : 'tr', true);
+      for (var k = 0; k < langBtns.length; k++) {
+        langBtns[k].addEventListener('click', function () {
+          applyLang(this.getAttribute('data-set-lang'), true);
         });
+      }
+
+      function markCopied() {
+        if (!copyBtn) return;
+        var idle = copyBtn.querySelector('.copy-idle');
+        var done = copyBtn.querySelector('.copy-done');
+        if (idle) idle.hidden = true;
+        if (done) done.hidden = false;
+        copyBtn.classList.add('is-copied');
+
+        if (copyTimer) window.clearTimeout(copyTimer);
+        copyTimer = window.setTimeout(function () {
+          if (idle) idle.hidden = false;
+          if (done) done.hidden = true;
+          copyBtn.classList.remove('is-copied');
+        }, 2000);
+      }
+
+      if (copyBtn && emailEl) {
+        copyBtn.addEventListener('click', function () {
+          var text = emailEl.textContent.trim();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(markCopied, function () {
+              fallbackCopy(text);
+            });
+          } else {
+            fallbackCopy(text);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        try {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          markCopied();
+        } catch (e) {}
       }
     })();
   </script>
